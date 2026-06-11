@@ -1,8 +1,8 @@
 {
   "tacoma_1080p": {
-    "versionCode": 190000006,
-    "versionName": "1.4",
-    "url": "",
-    "notes": "初始版本"
+    "versionCode": 190000007,
+    "versionName": "1.4-test",
+    "url": "https://github.com/KXXNAV/launcher-releases/releases/download/v1.4-test/app-debug.apk",
+    "notes": "测试更新推送"
   }
 }
